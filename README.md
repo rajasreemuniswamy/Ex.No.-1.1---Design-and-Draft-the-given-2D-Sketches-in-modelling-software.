@@ -1,48 +1,41 @@
-# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+Ex.No.-1.1-Design and Draft the given 2D modelling software.
+____________________________________________________
 
-## AIM
+AIM:
 
 To sketch the given drawing with dimensions using fusion 360 tool.
 
-## REQUIREMENTS
+REQUIREMENTS:
 
-  1. Autodesk fusion 360
-  2. Windows 10
-  3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
-  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-  
-## PROCEDURE
+1.  Autodesk fusion 360
+2.  Windows 10
+3.  16 GB of RAM (integrated graphics recommend 2GB or more)
+4.  2.5 Mbps or faster download; 500kbps or faster upload.
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+PROCEDURE:
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+Open Autodesk Fusion 360, open a new file, and start a sketch. First, go to Create and select the Front View. Then, start drawing lines and  add dimensions.
+                
+Draw a vertical line of 65 mm by selecting the Line tool at the top. Now, draw a circle with a diameter of 40 mm from the centre. With the same centre, draw another circle with a diameter of 66 mm over the 40 mm circle. Also, draw a circle with a diameter of 20 mm and an outer circle with a diameter of 32 mm at the top of the vertical line of 65 mm.
+From the 65 mm line, draw another two lines of lengths 26 mm and 24 mm vertically and mark the dimensions. Now, draw two lines of 47 mm from the centre. Draw two circles with an inner diameter of 10 mm and an outer diameter of 20 mm at a vertical distance of 24 mm and a horizontal distance of 47 mm from the centre.
+Now, draw two circles with an inner radius of 7 mm and an outer radius of 10 mm on either side, at a vertical distance of 26 mm and a horizontal distance of 47 mm from the centre.
+Using the Mirror tool, select the objects, i.e., the circles of radii 7 mm and 10 mm, and select the mirror line, i.e., the vertical line. By clicking OK, the objects will be projected onto the other side.
+                   
+Now, draw a circle of radius 6 mm on the 40 mm circle using the Circular Pattern tool. Select the object and specify the number of objects to be patterned.
+After creating six circles of radius 6 mm using the Pattern tool, modify the structure by trimming the top parts of those six circles using the Trim tool.                                                 
+Now, draw a circle of radius 64 mm. Open the Constraints menu and select the Tangent tool. First, select the 64 mm radius circle and then select the circle at the top with a diameter of 32 mm. Again, select the 64 mm radius circle and then select the circle with a diameter of 66 mm.
+                        
+Trim the remaining portions using the Trim tool and follow the same procedure for the other side.
+Repeat the same procedure by drawing a circle of radius 20 mm. Using the Constraints menu, select the circles and then trim the remaining portions. Do exactly the same for the other side of the sketch.                                              
+                                    
+Now, draw two circles with radii of 20 mm and 10 mm. Using the Tangent constraint, connect those two circles to the main circle of diameter 66 mm and the circles at the bottom. Using the Mirror tool, you can create the same geometry on the other side.
+After trimming, click Finish Sketch at the top. After finishing the sketch, switch to Drawing mode to plot the sketch according to ISO.
+                                 
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+RESULT:
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+OUTPUT:
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
-
-
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
-
-## OUTPUT
+     Thus, the given sketch is drawn and drafted using fusion 360 tool 
 
 
-## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
