@@ -16,7 +16,7 @@ PROCEDURE:
 
 1.Open Autodesk Fusion 360, open a new file, and start a sketch. First, go to Create and select the Front View. Then, start drawing lines and  add dimensions.           
 Draw a vertical line of 65 mm by selecting the Line tool at the top. Now, draw a circle with a diameter of 40 mm from the centre. With the same centre, draw another circle with a diameter of 66 mm over the 40 mm circle. Also, draw a circle with a diameter of 20 mm and an outer circle with a diameter of 32 mm at the top of the vertical line of 65 mm.
-<img width="200" height="155" alt="Screenshot 2026-11-12 123047" src="https://github.com/user-attachments/assets/fae8352e-9270-479e-afdc-0bfa51cd2307" />    
+<img width="350" height="300" alt="Screenshot 2026-11-12 123047" src="https://github.com/user-attachments/assets/fae8352e-9270-479e-afdc-0bfa51cd2307" />    
 
 
 2.From the 65 mm line, draw another two lines of lengths 26 mm and 24 mm vertically and mark the dimensions. Now, draw two lines of 47 mm from the centre. Draw two circles with an inner diameter of 10 mm and an outer diameter of 20 mm at a vertical distance of 24 mm and a horizontal distance of 47 mm from the centre.
